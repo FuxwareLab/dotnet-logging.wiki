@@ -29,7 +29,7 @@ var loggerFactory = LoggerFactory.Create(builder =>
     builder.SetMinimumLevel(LogLevel.Warning);
 });
 
-var logger = loggerFactory.CreateLogger("My-Logger");
+var logger = loggerFactory.CreateLogger("MyLogger");
 
 ```
 Hier wird die LoggerFactory benutzt, um einen Konsolen-Logger zu erzeugen, der erst ab dem Log-Level Warning Log-Nachrichten verfasst.
