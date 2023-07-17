@@ -65,3 +65,5 @@ Wir nutzen zuerst den ConfigurationBuilder, um die appsettings.json Datei zu lad
 
 Wir haben hier an dieser Stelle ein paar Zeilen mehr Code produziert, allerdings auch die Möglichkeit das Log-Level in der JSON-Datei auszutauschen, ohne
 die Anwendung neu bauen und beim Kunden deployen zu müssen.
+
+**Bitte beachtet das wir hier alle Schritte manuell durchgeführt haben, in vielen Frameworks wird z.B. die appsettings.json automatisch eingelesen. Bei ASP.NET z.B. passiert dies vollautomatisch, so das der erste Code-Block mit dem ConfugrationBuilder komplett entfällt und die Arbeit noch mehr erleichtert wird.**
