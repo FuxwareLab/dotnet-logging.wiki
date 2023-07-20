@@ -1,1 +1,2 @@
--
+# Allgemeine Beschreibung
+Die "Log Category" ist ein Hilfsmittel, um zur Laufzeit verschiedenen Klassen/Services die am Logging teilnehmen, voneinander unterscheiden zu können. Es könnte jedem Log die selbe Category mitgegeben werden, doch in der Regel versucht man sich hier etwas geordneter aufzustellen. In der Regel ist es sinnvoll nicht jedem Log seinen eigenen Namen zu geben, sondern gewisse Themen/Domänen aufzubauen in denen man beim Logging unterscheiden möchte, daher auch der Name Category. Jedem Log einen eigenen Namen bzw. eine eigene Category zu geben, ist dennoch ein probates Mittel und kann je nach Konventionen der Entwicklungsabteilung demnach auch umgesetzt werden.
