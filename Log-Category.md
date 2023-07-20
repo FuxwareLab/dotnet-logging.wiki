@@ -14,7 +14,19 @@ var loggerFactory = LoggerFactory.Create(builder =>
 //Erstellung der Logger mit Category-Name
 var invoiceLogger = loggerFactory.CreateLogger("Invoice");
 var supportTicketLogger = loggerFactory.CreateLogger("SupportTicket");
-```` 
+```
 
-Bitte beachtet das wenn ihr in einer Umgebung mit beispielsweise Dependency Injection (DI) arbeitet und dort einen Logger<T> in die Klassen injiziert,
-dort ebenfalls der genertische Typ T als Category-Name genommen wird. Das injizieren eines Loggers<Invoice> ist also Equivalent zu einer Erzeugung des Loggers in der Factory, mit loggerFactory.CreateLogger("Invoice");
+Bitte beachtet das wenn ihr in einer Umgebung mit beispielsweise Dependency Injection (DI) arbeitet und dort die generische Variante vom Interface ILogger verwendet, der generische Typ als Category-Name genommen wird. Beispiel:
+
+```csharp
+var invoiceLogger = loggerFactory.CreateLogger("Invoice");
+
+// Ist Equivalent zu einer Dependency-Injection mit
+
+public class InvoiceController(ILogger<Invoice> logger) 
+{
+  // ...
+}
+
+```
+Ihr habt also bei der Dependency-Injection die Möglichkeit, über den generischen Typ T einen Category-Name mitzuliefern und solltet dieses Feature auch nutzen.
